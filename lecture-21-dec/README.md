@@ -30,20 +30,6 @@ Exempelkod för att komma igång. Se till att du förstår syftet med varje kodr
 ```
 
 
-Gör övningarna i kompendiet:
-
-+ 4.2
-+ 4.3
-+ 4.4
-+ 4.6
-
----
-
-När du hinner:
-+ 4.5
-+ 4.7
-+ 4.8
-
 ---
 
 Rekommenderad läsning:
