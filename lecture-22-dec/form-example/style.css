@@ -1,0 +1,125 @@
+/* 
+=========================
+GLOBAL STYLING
+========================= 
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f2;
+    color: #333;
+    line-height: 1.5;
+}
+
+.main {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.main-title {
+    margin: 0;
+    color: #166534;
+    text-align: center;
+}
+
+.main-text {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+/* 
+=========================
+FORM STYLING
+========================= 
+*/
+.form {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.form-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.form-input {
+	padding: 0.75rem;
+	border-radius: 6px;
+	border: 2px solid #ccc;
+	background-color: #fff;
+	color: #333;
+}
+
+.form-input {
+	padding: 0.75rem;
+}
+
+.form-button {
+	padding: 1rem;
+	border: none;
+	border-radius: 6px;
+	background-color: #16a34a;
+	color: #fff;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.form-button:hover {
+	background-color: #15803d;
+}
+
+.form-button:active {
+	background-color: #14532d;
+}
+
+.form-button:disabled {
+	cursor: not-allowed;
+	background-color: #ccc;
+}
+
+/* 
+=========================
+FOCUS STYLING
+========================= 
+*/
+input[type=text]:focus,
+input[type=password]:focus,
+input[type=email]:focus,
+select:focus {
+	outline: 2px solid #16a34a;
+}
+
+/* 
+=========================
+VALIDATION STYLING
+========================= 
+*/
+input[type=text]:user-invalid,
+input[type=password]:user-invalid,
+input[type=email]:user-invalid,
+select:user-invalid {
+	outline: none;
+	border-color: #dc2626;
+}
+
+input[type=text]:user-valid,
+input[type=password]:user-valid,
+input[type=email]:user-valid,
+select:user-valid {
+	outline: none;
+	border-color: #16a34a;
+}
+
+

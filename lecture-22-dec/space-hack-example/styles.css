@@ -1,0 +1,64 @@
+/* BASE */
+:root {
+    --black-purple: #2E2D31;
+    --darkest-purple: #220B5E;
+    --dark-purple: #3B1D98;
+    --purple: #513779;
+    --light-purple: #7654B4;
+    --lightest-purple: #967ECB;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* GENERIC */
+
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+p, button {
+    font-family: 'Inconsolata', monospace;
+}
+
+.box-image {
+    width: 70%;
+}
+
+/* COLOR UTILITY CLASSES */
+
+.bg-black-purple {
+    background-color: var(--black-purple);
+}
+
+.bg-darkest-purple {
+    background-color: var(--darkest-purple);
+}
+
+.bg-dark-purple {
+    background-color: var(--dark-purple);
+}
+
+.bg-purple {
+    background-color: var(--purple);
+}
+
+.bg-light-purple {
+    background-color: var(--light-purple);
+}
+
+.bg-lightest-purple {
+    background-color: var(--lightest-purple);
+}
+
+/* HEADER */
+

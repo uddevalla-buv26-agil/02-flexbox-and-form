@@ -32,6 +32,7 @@ När du hinner:
 
 **Tisdag**
 
++ [Spacke Hack](./exercises/space-hack/) är er "läxa" fram tills den 4 januari
 
 
 ## Veckomål
